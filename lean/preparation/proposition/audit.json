@@ -1,0 +1,37 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "模数一时分子为二，分母为一。零模数只在表示域中出现，其取值可从尾部极限删除。",
+      "clause": "two-totient-related-minima",
+      "conclusion": "两个自然数下确界均在对应非空集合中达到，故给出原文的精确最小值且分母为正。",
+      "definitions": "用带素数谓词与余一条件的集合定义分子，用正性及欧拉函数的可整除性定义分母。",
+      "dependencies": "使用 Dirichlet 定理、素数的欧拉函数等于前驱，以及自然数非空集合的最小元性质。",
+      "hypotheses": "任一正模数与一互素，Dirichlet 定理保证素数候选，素数自身也满足第二个最小值的条件。",
+      "nonvacuity": "每个正模数都至少存在一个适用的素数候选，且该候选与分母所用的可整除性相容。",
+      "quantifiers": "每个正模数各有一对最小值，取最小值所遍历的是满足相应条件的全部正整数输入。",
+      "scope_and_credit": "两个最小值定义见 Erdős 一九七九年末段，次年专著以另一对字母重述。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "计数的零端点及截点是否计入都只有有限误差。向上取整数阈值覆盖任意实数阈值。",
+      "clause": "ratio-tends-to-infinity-on-density-one-set",
+      "conclusion": "实数域的比值在该密度一集合的整个尾部趋于正无穷。等号集合的正下密度否定这一存在性。",
+      "definitions": "第一项是计数比例趋于一，第二项以自然数尾部与集合主滤子的交作为取极限的定义域。",
+      "dependencies": "使用 Mathlib 的 Nat.count、Tendsto 和主滤子。逐阈值读法与共同集合读法之间使用分段对角构造。",
+      "hypotheses": "沿集演算要求该集具有自然密度一。正模数上的两个值来自前一条定义。",
+      "nonvacuity": "任一密度一集合都包含任意远的指标，既使滤子非空，也使任何固定阈值真正可检验。",
+      "quantifiers": "存在同一个密度一集合。每个实数阈值都有自身的截点，此后在该集内的所有指标均超过阈值。",
+      "scope_and_credit": "原命题归 Erdős。Erdős 与 Graham 次年重述。Turturean 固定书面稿定理及推论给出后来的否证。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "b32d30c0885ebd6a63d89866b910f9f5a4a3f91b7808e6a0de5122a1034a6555",
+  "repository": "lean4human/L4H-20261214-181617-F710-LeastPrimeToTotientInputRatioDivergesAtDensityOne",
+  "reviewer_operation": "site-review-I4OGW3B7l21lqGdbSyhl7768rl81QT0uTZskbtwE9Vc",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "原文的两个最小值和几乎处处的比值增长均在冻结命题中有对应。共同密度一集合的存在蕴含每个阈值的失败集合密度零。反向用递增整数阈值和相应截点逐段选取，当计数截点位于某段时，以该段失败集合支配此前全部删点，只剩有限端点误差。因而目标及其否定完整回答原问。",
+  "source_digest": "96a9bb62906a478fa7b6726d330e3d5991fe547bd34449ac4872c8ad4c71c787",
+  "target_id": "proposition"
+}

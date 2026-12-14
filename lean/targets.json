@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "8a8412dedcf7366ea6a68b8c7452cdf82fbd25b66b5d34ca0da261564960d78c",
-      "source": {
-        "revision": "7f7c8769cfbf765ebe622496d096e788711a25f8",
-        "path": "README.md",
-        "sha256": "96a9bb62906a478fa7b6726d330e3d5991fe547bd34449ac4872c8ad4c71c787",
-        "authors": [
-          "Paul Erdős"
-        ],
-        "locator": "Astérisque 61 (1979), printed p. 80, final sentence of the last paragraph. Restated in Erdős and Graham (1980), printed p. 91, as the second question in the totient paragraph.",
-        "prior_credit": "David Turturean’s September 2026 manuscript gives a negative answer in Corollary 1.2 because equality occurs on a set of positive lower density. The accompanying Lean development uses ten literature assumptions."
-      },
       "reading": {
         "en": {
           "statement": "Is there a set $A$ of positive integers of natural density one such that $p_n/m_n\\to+\\infty$ as $n\\to\\infty$ through $A$?\n\n> I am sure that $p^{(n)}/u_n\\to\\infty$ holds for almost all $n$.",
@@ -35,7 +23,43 @@
           "title": "埃尔德什第 456 题：最小同余素数与欧拉函数整除最小输入之比的几乎处处发散",
           "value": "刻画剔除自然密度零的指标后，这两个最小值的乘法差距能否趋于无穷。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "模数一给出比值二。去掉模数零及修正计数端点不改变两种尾部极限。",
+        "correspondence": {
+          "conclusion": "存在一个共同的密度一集合，在其中的充分大指标上，比值最终超过每个给定实数阈值。",
+          "correspondence": "两个下确界是自然数非空集合的最小元。Lean 的自然数计数与正整数前缀计数只有端点误差。限制滤子给出沿共同集合的极限。",
+          "definitions": "分子是余一同余类中最小的素数，分母是欧拉函数值为模数的整数倍的最小正输入。自然密度采用正整数前缀计数。",
+          "hypotheses": "模数为正整数。比值沿一个自然密度一的集合计算，两项最小值均由 Dirichlet 定理和素数的欧拉函数公式保证存在。",
+          "reviewer": "site-review-I4OGW3B7l21lqGdbSyhl7768rl81QT0uTZskbtwE9Vc",
+          "scope": "覆盖 Paul Erdős 的比值猜想及后来的第二问。固定论文的等号集合给出全命题的否定。",
+          "source_statement": "埃尔德什一九七九年论文印本第八十页末句，是同八〇年合著专著印本第九十一页第二问相同的比值发散命题。"
+        },
+        "dependencies": "使用 Dirichlet 定理、素数的欧拉函数公式、自然数下确界和滤子。后续书面解答只属于研究归功。",
+        "domains": "正整数模数及输入、自然数素数、实数除法和实数阈值。",
+        "evidence": {
+          "audit_sha256": "5cda30d390d729050bd72c8adcf4e5fe39267ecaafa7b2f28b5c359b8822373a",
+          "owner_pull_request": 1,
+          "proposal_sha256": "b32d30c0885ebd6a63d89866b910f9f5a4a3f91b7808e6a0de5122a1034a6555"
+        },
+        "nonvacuity": "密度一集合必无界且与充分远的自然数尾部相交，故沿集极限不能通过空集合成立。",
+        "preparer": "site-publication-7f7c8769cfbf765ebe622496d096e788711a25f8",
+        "reviewer": "site-review-I4OGW3B7l21lqGdbSyhl7768rl81QT0uTZskbtwE9Vc",
+        "source_sha256": "96a9bb62906a478fa7b6726d330e3d5991fe547bd34449ac4872c8ad4c71c787",
+        "target_digest": "8a8412dedcf7366ea6a68b8c7452cdf82fbd25b66b5d34ca0da261564960d78c"
+      },
+      "source": {
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Astérisque 61 (1979), printed p. 80, final sentence of the last paragraph. Restated in Erdős and Graham (1980), printed p. 91, as the second question in the totient paragraph.",
+        "path": "README.md",
+        "prior_credit": "David Turturean’s September 2026 manuscript gives a negative answer in Corollary 1.2 because equality occurs on a set of positive lower density. The accompanying Lean development uses ten literature assumptions.",
+        "revision": "7f7c8769cfbf765ebe622496d096e788711a25f8",
+        "sha256": "96a9bb62906a478fa7b6726d330e3d5991fe547bd34449ac4872c8ad4c71c787"
+      },
+      "state": "ready",
+      "target_digest": "8a8412dedcf7366ea6a68b8c7452cdf82fbd25b66b5d34ca0da261564960d78c"
     }
   }
 }
